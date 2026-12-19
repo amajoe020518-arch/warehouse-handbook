@@ -1,0 +1,9 @@
+{
+    "name": "Warehouse Handbook",
+    "image": "mcr.microsoft.com/evcontainers/python:3.12",
+    "postCreateCommand": "pip installmkdocs==1.6.1",
+    "forwardPorts": [8000],
+    "customizations": {
+        "vscode": {"extensions": ["yzhang.markdaown-all-in-one"]}
+    }
+}

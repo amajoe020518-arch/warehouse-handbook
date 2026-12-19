@@ -1,0 +1,4 @@
+site_name: Warehouse Handbook
+nav:
+  -Home: index.md
+  -Receiving: receiving.md
